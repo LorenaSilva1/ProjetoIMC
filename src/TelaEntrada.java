@@ -27,7 +27,7 @@ public class TelaEntrada extends JFrame {
         botaoCalcular = new JButton("Calcular IMC");
         add(botaoCalcular);
 
-        // Ação do botão
+        
         botaoCalcular.addActionListener(e -> {
 
             try {
